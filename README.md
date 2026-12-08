@@ -1,5 +1,8 @@
 # patchlens
 
+[![CI](https://github.com/rfc1180/patchlens/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/patchlens/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Zero-dependency Python CLI for fast local & **xAI Grok**-powered `git diff` code reviews.
 
 `patchlens` filters noisy files (lockfiles, minified bundles, binaries), tracks token budgets, runs instant offline safety heuristics (hardcoded secrets, leftover debuggers, `eval`/`shell=True`, `TODO`s), and optionally sends the clean diff to **xAI Grok** (`grok-code-fast-1` by default) or any OpenAI-compatible API for structured bug & security review.
@@ -15,7 +18,7 @@ Zero-dependency Python CLI for fast local & **xAI Grok**-powered `git diff` code
 ## Install
 
 ```bash
-pip install -e .
+pip install git+https://github.com/rfc1180/patchlens.git
 ```
 
 Or run directly without installing:
