@@ -18,6 +18,10 @@ Zero-dependency Python CLI for fast local & **xAI Grok**-powered `git diff` code
 ## Install
 
 ```bash
+# Try instantly without installing (requires uv)
+uvx --from git+https://github.com/rfc1180/patchlens.git patchlens --help
+
+# Or install permanently
 pip install git+https://github.com/rfc1180/patchlens.git
 ```
 
@@ -91,6 +95,11 @@ Summary: Adds login helper with a hardcoded API key and leftover debugger hook.
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## Related
+
+- [promptbench](https://github.com/rfc1180/promptbench) — repeatable LLM prompt eval & latency benchmark runner
+- [tokencut](https://github.com/rfc1180/tokencut) — codebase LLM token-weight & context budget profiler
 
 ## License
 
